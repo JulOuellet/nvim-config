@@ -149,6 +149,7 @@ return {
 			"taplo",
 			"clangd",
 			"just",
+			"elixirls",
 		})
 	end,
 }

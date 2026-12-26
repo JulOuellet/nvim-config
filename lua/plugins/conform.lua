@@ -22,12 +22,16 @@ return {
 				toml = { "taplo" },
 				c = { "clang_format" },
 				just = { "just" },
+				elixir = { "mix" },
 			},
-			format_on_save = {
-				lsp_fallback = true,
-				async = false,
-				timeout_ms = 500,
-			},
+			format_on_save = function(bufnr)
+				local ft = vim.bo[bufnr].filetype
+				-- Mix starts the Erlang VM on each invocation.
+				return {
+					lsp_fallback = true,
+					timeout_ms = ft == "elixir" and 3000 or 500,
+				}
+			end,
 			formatters = {
 				pg_format = {
 					command = "pg_format",

@@ -21,6 +21,7 @@
           gcc
           nodejs
           go
+          elixir
           fd
           tree-sitter
 
@@ -39,6 +40,7 @@
           taplo
           clang-tools
           just-lsp
+          elixir-ls
 
           # formatter packages
           gofumpt
