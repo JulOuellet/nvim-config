@@ -148,6 +148,7 @@ return {
 			"rust_analyzer",
 			"taplo",
 			"clangd",
+			"ols",
 			"just",
 			"elixirls",
 		})

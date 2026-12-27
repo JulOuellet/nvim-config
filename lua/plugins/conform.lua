@@ -21,6 +21,7 @@ return {
 				rust = { "rustfmt" },
 				toml = { "taplo" },
 				c = { "clang_format" },
+				odin = { "odinfmt" },
 				just = { "just" },
 				elixir = { "mix" },
 			},

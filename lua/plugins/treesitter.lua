@@ -27,6 +27,7 @@ return {
 			"rust",
 			"toml",
 			"c",
+			"odin",
 			"just",
 			"elixir",
 		})

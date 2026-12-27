@@ -19,6 +19,7 @@
           # neovim plugins dependencies
           ripgrep
           gcc
+          odin
           nodejs
           go
           elixir
@@ -39,6 +40,10 @@
           rust-analyzer
           taplo
           clang-tools
+          # The pinned ols package includes odinfmt but omits the builtin definitions.
+          (ols.overrideAttrs {
+            postInstall = "cp -r builtin $out/bin/";
+          })
           just-lsp
           elixir-ls
 
