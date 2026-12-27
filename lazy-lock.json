@@ -13,7 +13,7 @@
   "nvim-autopairs": { "branch": "master", "commit": "f44225babc62e66ab77e4a9ab3af5223cbe518e4" },
   "nvim-dap": { "branch": "master", "commit": "844fb68fb8716fb85e68e133668f4f195ac7aa5f" },
   "nvim-jdtls": { "branch": "master", "commit": "6e9d953f0b82bccdb834cfde0e893f3119c22592" },
-  "nvim-lspconfig": { "branch": "master", "commit": "f8af3741eff36b4034edcf7f624e461ce3e0d055" },
+  "nvim-lspconfig": { "branch": "master", "commit": "d74c816c4917a3b752adb68b24f82c3900088705" },
   "nvim-treesitter": { "branch": "main", "commit": "8ba77e79d8d734ac2184bfee0aaff397d3eb7f49" },
   "nvim-web-devicons": { "branch": "master", "commit": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b" },
   "snacks.nvim": { "branch": "main", "commit": "f0b53692ffae53647b2cfd2627e8d9254994fa04" },
